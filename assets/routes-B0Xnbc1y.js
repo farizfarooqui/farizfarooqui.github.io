@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./Portfolio-LyPa6c6l.js";import{m as n}from"./index-BVvrMIXm.js";var r=n();function i(){return r.jsxs(r.Fragment,{children:[r.jsx(t,{}),r.jsx(e,{})]})}export{i as component};
