@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./Portfolio-COKQpjuc.js";import{m as n}from"./index-B730MtTh.js";var r=n();function i(){return r.jsxs(r.Fragment,{children:[r.jsx(t,{}),r.jsx(e,{})]})}export{i as component};
